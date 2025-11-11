@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "811851476379",
+    "firebase_url": "https://teddy-1debd-default-rtdb.firebaseio.com",
+    "project_id": "teddy-1debd",
+    "storage_bucket": "teddy-1debd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:811851476379:android:d21ee4483ea526430d053e",
+        "android_client_info": {
+          "package_name": "com.example.app_pelu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-MUdX29jIuV6hbYQNBEwfBziM0RcELfE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
